@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:01:50Z",
+  "generated_at": "2026-11-30T02:11:51Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -44,40 +44,8 @@
       "id": "29067",
       "nombre": "Málaga capital",
       "referencia": "Costa",
-      "dias": [
-        {
-          "fecha": "2026-11-29",
-          "probPrecipitacion": 0,
-          "vientoVelocidad": 10,
-          "vientoDireccion": "NE",
-          "tempMax": 19,
-          "tempMin": 4
-        },
-        {
-          "fecha": "2026-11-30",
-          "probPrecipitacion": 0,
-          "vientoVelocidad": 10,
-          "vientoDireccion": "E",
-          "tempMax": 19,
-          "tempMin": 9
-        },
-        {
-          "fecha": "2026-12-01",
-          "probPrecipitacion": 5,
-          "vientoVelocidad": 10,
-          "vientoDireccion": "O",
-          "tempMax": 19,
-          "tempMin": 10
-        },
-        {
-          "fecha": "2026-12-02",
-          "probPrecipitacion": 20,
-          "vientoVelocidad": 10,
-          "vientoDireccion": "SE",
-          "tempMax": 20,
-          "tempMin": 11
-        }
-      ],
+      "error": "HTTP Error 500: Internal Server Error",
+      "dias": [],
       "horas_hoy": [
         {
           "hora": 0,
