@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:22:46Z",
+  "generated_at": "2026-12-01T09:41:33Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -1014,8 +1014,40 @@
       "id": "29094",
       "nombre": "Vélez-Málaga",
       "referencia": "Axarquía",
-      "error": "HTTP Error 500: Internal Server Error",
-      "dias": [],
+      "dias": [
+        {
+          "fecha": "2026-12-01",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 10,
+          "vientoDireccion": "S",
+          "tempMax": 19,
+          "tempMin": 9
+        },
+        {
+          "fecha": "2026-12-02",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 15,
+          "vientoDireccion": "SE",
+          "tempMax": 20,
+          "tempMin": 9
+        },
+        {
+          "fecha": "2026-12-03",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 10,
+          "vientoDireccion": "SE",
+          "tempMax": 20,
+          "tempMin": 9
+        },
+        {
+          "fecha": "2026-12-04",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 10,
+          "vientoDireccion": "SE",
+          "tempMax": 20,
+          "tempMin": 10
+        }
+      ],
       "horas_hoy": [
         {
           "hora": 7,
@@ -1176,8 +1208,40 @@
       "id": "29075",
       "nombre": "Nerja",
       "referencia": "Costa - Axarquía",
-      "error": "HTTP Error 429: Too Many Requests",
-      "dias": [],
+      "dias": [
+        {
+          "fecha": "2026-12-01",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 10,
+          "vientoDireccion": "SE",
+          "tempMax": 18,
+          "tempMin": 12
+        },
+        {
+          "fecha": "2026-12-02",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 20,
+          "vientoDireccion": "SE",
+          "tempMax": 18,
+          "tempMin": 12
+        },
+        {
+          "fecha": "2026-12-03",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 15,
+          "vientoDireccion": "SE",
+          "tempMax": 19,
+          "tempMin": 13
+        },
+        {
+          "fecha": "2026-12-04",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 15,
+          "vientoDireccion": "SE",
+          "tempMax": 19,
+          "tempMin": 13
+        }
+      ],
       "horas_hoy": [
         {
           "hora": 7,
