@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:41:22Z",
+  "generated_at": "2026-12-01T06:02:48Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -558,40 +558,8 @@
       "id": "29015",
       "nombre": "Antequera",
       "referencia": "Comarca de Antequera",
-      "dias": [
-        {
-          "fecha": "2026-11-30",
-          "probPrecipitacion": 0,
-          "vientoVelocidad": 15,
-          "vientoDireccion": "S",
-          "tempMax": 16,
-          "tempMin": 5
-        },
-        {
-          "fecha": "2026-12-01",
-          "probPrecipitacion": 0,
-          "vientoVelocidad": 25,
-          "vientoDireccion": "SE",
-          "tempMax": 16,
-          "tempMin": 5
-        },
-        {
-          "fecha": "2026-12-02",
-          "probPrecipitacion": 0,
-          "vientoVelocidad": 25,
-          "vientoDireccion": "SE",
-          "tempMax": 16,
-          "tempMin": 5
-        },
-        {
-          "fecha": "2026-12-03",
-          "probPrecipitacion": 0,
-          "vientoVelocidad": 20,
-          "vientoDireccion": "SE",
-          "tempMax": 17,
-          "tempMin": 6
-        }
-      ],
+      "error": "HTTP Error 500: Internal Server Error",
+      "dias": [],
       "horas_hoy": [
         {
           "hora": 0,
