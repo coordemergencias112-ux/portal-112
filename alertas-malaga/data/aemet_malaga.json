@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:22:39Z",
+  "generated_at": "2026-12-02T23:41:21Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -560,8 +560,40 @@
       "id": "29075",
       "nombre": "Nerja",
       "referencia": "Costa - Axarquía",
-      "error": "HTTP Error 429: Too Many Requests",
-      "dias": [],
+      "dias": [
+        {
+          "fecha": "2026-12-02",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 10,
+          "vientoDireccion": "N",
+          "tempMax": 18,
+          "tempMin": 12
+        },
+        {
+          "fecha": "2026-12-03",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 20,
+          "vientoDireccion": "SE",
+          "tempMax": 19,
+          "tempMin": 13
+        },
+        {
+          "fecha": "2026-12-04",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 10,
+          "vientoDireccion": "N",
+          "tempMax": 19,
+          "tempMin": 12
+        },
+        {
+          "fecha": "2026-12-05",
+          "probPrecipitacion": 0,
+          "vientoVelocidad": 5,
+          "vientoDireccion": "SE",
+          "tempMax": 18,
+          "tempMin": 12
+        }
+      ],
       "horas_hoy": [
         {
           "hora": 19,
