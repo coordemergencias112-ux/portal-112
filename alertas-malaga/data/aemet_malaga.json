@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:47:24Z",
+  "generated_at": "2026-12-31T19:09:16Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -38,13 +38,13 @@
       "avisos": []
     }
   },
-  "avisos_error": "HTTP Error 401: Unauthorized",
+  "avisos_error": "HTTP Error 504: Gateway Timeout",
   "prevision": [
     {
       "id": "29067",
       "nombre": "Málaga capital",
       "referencia": "Costa",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "HTTP Error 502: Bad Gateway",
       "dias": [],
       "horas_hoy": []
     },
@@ -52,7 +52,7 @@
       "id": "29084",
       "nombre": "Ronda",
       "referencia": "Interior / Serranía",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "HTTP Error 502: Bad Gateway",
       "dias": [],
       "horas_hoy": []
     },
