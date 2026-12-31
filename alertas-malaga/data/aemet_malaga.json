@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:34:05Z",
+  "generated_at": "2026-12-31T14:47:10Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -38,7 +38,7 @@
       "avisos": []
     }
   },
-  "avisos_error": "HTTP Error 401: Unauthorized",
+  "avisos_error": "HTTP Error 502: Bad Gateway",
   "prevision": [
     {
       "id": "29067",
@@ -68,7 +68,7 @@
       "id": "29042",
       "nombre": "Coín",
       "referencia": "Valle del Guadalhorce",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "HTTP Error 502: Bad Gateway",
       "dias": [],
       "horas_hoy": []
     },
@@ -76,7 +76,7 @@
       "id": "29069",
       "nombre": "Marbella",
       "referencia": "Costa del Sol",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "HTTP Error 502: Bad Gateway",
       "dias": [],
       "horas_hoy": []
     },
