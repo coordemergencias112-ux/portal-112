@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:44:50Z",
+  "generated_at": "2026-12-31T18:02:30Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -60,7 +60,7 @@
       "id": "29015",
       "nombre": "Antequera",
       "referencia": "Comarca de Antequera",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     },
@@ -76,7 +76,7 @@
       "id": "29069",
       "nombre": "Marbella",
       "referencia": "Costa del Sol",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "HTTP Error 504: Gateway Timeout",
       "dias": [],
       "horas_hoy": []
     },
