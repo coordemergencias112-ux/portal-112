@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:51:14Z",
+  "generated_at": "2026-12-31T21:10:06Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -38,7 +38,7 @@
       "avisos": []
     }
   },
-  "avisos_error": "HTTP Error 401: Unauthorized",
+  "avisos_error": "The read operation timed out",
   "prevision": [
     {
       "id": "29067",
@@ -52,7 +52,7 @@
       "id": "29084",
       "nombre": "Ronda",
       "referencia": "Interior / Serranía",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     },
@@ -60,7 +60,7 @@
       "id": "29015",
       "nombre": "Antequera",
       "referencia": "Comarca de Antequera",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     },
@@ -68,7 +68,7 @@
       "id": "29042",
       "nombre": "Coín",
       "referencia": "Valle del Guadalhorce",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 504: Gateway Timeout",
       "dias": [],
       "horas_hoy": []
     },
@@ -76,7 +76,7 @@
       "id": "29069",
       "nombre": "Marbella",
       "referencia": "Costa del Sol",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "The read operation timed out",
       "dias": [],
       "horas_hoy": []
     },
@@ -84,7 +84,7 @@
       "id": "29094",
       "nombre": "Vélez-Málaga",
       "referencia": "Axarquía",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "The read operation timed out",
       "dias": [],
       "horas_hoy": []
     },
@@ -92,7 +92,7 @@
       "id": "29075",
       "nombre": "Nerja",
       "referencia": "Costa - Axarquía",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     }
