@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:37:37Z",
+  "generated_at": "2027-01-01T11:50:44Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -38,13 +38,13 @@
       "avisos": []
     }
   },
-  "avisos_error": "HTTP Error 502: Bad Gateway",
+  "avisos_error": "HTTP Error 401: Unauthorized",
   "prevision": [
     {
       "id": "29067",
       "nombre": "Málaga capital",
       "referencia": "Costa",
-      "error": "HTTP Error 502: Bad Gateway",
+      "error": "HTTP Error 504: Gateway Timeout",
       "dias": [],
       "horas_hoy": []
     },
@@ -68,7 +68,7 @@
       "id": "29042",
       "nombre": "Coín",
       "referencia": "Valle del Guadalhorce",
-      "error": "The read operation timed out",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     },
@@ -84,7 +84,7 @@
       "id": "29094",
       "nombre": "Vélez-Málaga",
       "referencia": "Axarquía",
-      "error": "HTTP Error 504: Gateway Timeout",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     },
