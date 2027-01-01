@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:33:21Z",
+  "generated_at": "2027-01-01T22:56:16Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -38,7 +38,7 @@
       "avisos": []
     }
   },
-  "avisos_error": "The read operation timed out",
+  "avisos_error": "HTTP Error 401: Unauthorized",
   "prevision": [
     {
       "id": "29067",
@@ -68,7 +68,7 @@
       "id": "29042",
       "nombre": "Coín",
       "referencia": "Valle del Guadalhorce",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "HTTP Error 504: Gateway Timeout",
       "dias": [],
       "horas_hoy": []
     },
@@ -76,7 +76,7 @@
       "id": "29069",
       "nombre": "Marbella",
       "referencia": "Costa del Sol",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "The read operation timed out",
       "dias": [],
       "horas_hoy": []
     },
