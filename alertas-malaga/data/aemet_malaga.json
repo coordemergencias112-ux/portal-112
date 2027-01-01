@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:51:37Z",
+  "generated_at": "2027-01-01T11:16:16Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -38,13 +38,13 @@
       "avisos": []
     }
   },
-  "avisos_error": "HTTP Error 401: Unauthorized",
+  "avisos_error": "HTTP Error 502: Bad Gateway",
   "prevision": [
     {
       "id": "29067",
       "nombre": "Málaga capital",
       "referencia": "Costa",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "HTTP Error 502: Bad Gateway",
       "dias": [],
       "horas_hoy": []
     },
