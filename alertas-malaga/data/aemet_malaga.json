@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:17:18Z",
+  "generated_at": "2027-01-01T02:24:36Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -38,7 +38,7 @@
       "avisos": []
     }
   },
-  "avisos_error": "HTTP Error 504: Gateway Timeout",
+  "avisos_error": "HTTP Error 401: Unauthorized",
   "prevision": [
     {
       "id": "29067",
@@ -84,7 +84,7 @@
       "id": "29094",
       "nombre": "Vélez-Málaga",
       "referencia": "Axarquía",
-      "error": "HTTP Error 504: Gateway Timeout",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     },
