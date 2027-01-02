@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:32:00Z",
+  "generated_at": "2027-01-02T04:56:56Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -38,7 +38,7 @@
       "avisos": []
     }
   },
-  "avisos_error": "HTTP Error 401: Unauthorized",
+  "avisos_error": "HTTP Error 504: Gateway Timeout",
   "prevision": [
     {
       "id": "29067",
@@ -68,7 +68,7 @@
       "id": "29042",
       "nombre": "Coín",
       "referencia": "Valle del Guadalhorce",
-      "error": "The read operation timed out",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     },
