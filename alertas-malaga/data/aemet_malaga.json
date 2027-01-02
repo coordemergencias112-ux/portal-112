@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:59:25Z",
+  "generated_at": "2027-01-02T09:21:40Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -60,7 +60,7 @@
       "id": "29015",
       "nombre": "Antequera",
       "referencia": "Comarca de Antequera",
-      "error": "HTTP Error 504: Gateway Timeout",
+      "error": "HTTP Error 401: Unauthorized",
       "dias": [],
       "horas_hoy": []
     },
@@ -84,7 +84,7 @@
       "id": "29094",
       "nombre": "Vélez-Málaga",
       "referencia": "Axarquía",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "The read operation timed out",
       "dias": [],
       "horas_hoy": []
     },
