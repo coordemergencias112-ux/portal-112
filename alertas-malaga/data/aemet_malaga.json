@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:12:08Z",
+  "generated_at": "2027-01-02T05:32:44Z",
   "avisos": {
     "612901": {
       "nombre": "Antequera",
@@ -44,7 +44,7 @@
       "id": "29067",
       "nombre": "Málaga capital",
       "referencia": "Costa",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "HTTP Error 504: Gateway Timeout",
       "dias": [],
       "horas_hoy": []
     },
@@ -52,7 +52,7 @@
       "id": "29084",
       "nombre": "Ronda",
       "referencia": "Interior / Serranía",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "The read operation timed out",
       "dias": [],
       "horas_hoy": []
     },
@@ -60,7 +60,7 @@
       "id": "29015",
       "nombre": "Antequera",
       "referencia": "Comarca de Antequera",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "The read operation timed out",
       "dias": [],
       "horas_hoy": []
     },
@@ -76,7 +76,7 @@
       "id": "29069",
       "nombre": "Marbella",
       "referencia": "Costa del Sol",
-      "error": "HTTP Error 401: Unauthorized",
+      "error": "The read operation timed out",
       "dias": [],
       "horas_hoy": []
     },
